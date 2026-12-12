@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sign-max.vercel.app/sitemap.xml
